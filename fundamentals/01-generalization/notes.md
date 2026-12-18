@@ -49,5 +49,4 @@ Fit polynomials of degree 1 to 9 to noisy wave-shaped data (12 training points,
 - Cross-validation
 - Early stopping
 
-## Questions I still have
--
+
