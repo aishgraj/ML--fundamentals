@@ -30,7 +30,4 @@
 - Keep the Jupyter terminal open; use a second tab for other commands.
 - Git: git add, git commit -m "...", git push.
 
-## Self-check
-1. Why is X 2D but y 1D?
-2. Why fit on training data only?
-3. Why is R2 = 0.997 not "99.7% accuracy"?
+
